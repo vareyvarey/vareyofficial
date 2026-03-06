@@ -42,17 +42,7 @@ function scrollTo(id: string) {
       <div class="hero-visual fade-in-up delay-3">
         <div class="avatar-wrapper">
           <div class="avatar">
-            <svg viewBox="0 0 120 120" fill="none" xmlns="http://www.w3.org/2000/svg">
-              <circle cx="60" cy="60" r="60" fill="url(#grad)"/>
-              <circle cx="60" cy="45" r="20" fill="rgba(255,255,255,0.9)"/>
-              <ellipse cx="60" cy="90" rx="32" ry="22" fill="rgba(255,255,255,0.9)"/>
-              <defs>
-                <linearGradient id="grad" x1="0" y1="0" x2="120" y2="120">
-                  <stop offset="0%" stop-color="#6366f1"/>
-                  <stop offset="100%" stop-color="#818cf8"/>
-                </linearGradient>
-              </defs>
-            </svg>
+            <img src="/avatar.png" alt="Varey" />
           </div>
           <div class="avatar-ring"></div>
         </div>
@@ -224,8 +214,8 @@ function scrollTo(id: string) {
 
 .avatar-wrapper {
   position: relative;
-  width: 200px;
-  height: 200px;
+  width: 220px;
+  height: 220px;
 }
 
 .avatar {
@@ -235,11 +225,14 @@ function scrollTo(id: string) {
   overflow: hidden;
   position: relative;
   z-index: 1;
+  box-shadow: var(--shadow-xl);
 }
 
-.avatar svg {
+.avatar img {
   width: 100%;
   height: 100%;
+  object-fit: cover;
+  object-position: center top;
 }
 
 .avatar-ring {
@@ -304,8 +297,8 @@ function scrollTo(id: string) {
   }
 
   .avatar-wrapper {
-    width: 150px;
-    height: 150px;
+    width: 160px;
+    height: 160px;
   }
 
   .stats {
